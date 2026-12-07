@@ -6,7 +6,7 @@
 ![ESP32](https://img.shields.io/badge/Hardware-ESP32-blue)
 ![Firmware](https://img.shields.io/badge/Firmware-V2.6.4-blue)
 ![Arduino](https://img.shields.io/badge/Platform-Arduino-00979D)
-![Status](https://img.shields.io/badge/Public_Build-Pending_Validation-orange)
+![Status](https://img.shields.io/badge/Public_Build-Compiled-orange)
 
 <p align="center">
   <img src="photos/01-desktop.webp" width="420" alt="Mini Retro PC ESP32">
