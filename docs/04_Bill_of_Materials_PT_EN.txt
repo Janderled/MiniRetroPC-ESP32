@@ -1,0 +1,24 @@
+MINI RETRO PC ESP32 — V2.6.4 | Janderled
+Lista de materiais / Bill of materials
+
+1 x ESP32 DevKit 30 pinos / 30-pin, WROOM-32, 4 MB
+1 x ILI9488 SPI 3.5 inch 480x320, SD integrated
+1 x DFPlayer Mini
+2 x SD/MicroSD FAT32 (video/catalog and audio)
+1 x Speaker / alto-falante Ø32 mm (check impedance and power)
+1 x 18650 1S + holder / suporte
+1 x TP4056 protected / com proteção, charge current matched to cell
+1 x MT3608 boost converter 5 V regulated
+1 x DC main switch / chave geral
+3 x Normally-open buttons / botões NA
+3 x LEDs + appropriate series resistors / resistores limitadores
+2 x 22 ohm resistors (SPI SCK and MOSI; validated)
+2 x 10 kohm resistors (GPIO34 and GPIO35 external pull-ups)
+1 x 1 kohm resistor (DFPlayer RX series)
+1 x Compatible backlight driver / driver compatível
+1 x Five-contact joystick/mouse module / módulo mouse
+1 set x Custom Mini-DIN 6 connector and cable (not PS/2)
+1 set x 3D printed parts, fasteners, wiring, insulation
+
+Values are reference assembly specifications. Verify actual module ratings and fit before purchasing.
+Valores de referência; conferir as características dos módulos e medidas antes da compra.
