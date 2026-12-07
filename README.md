@@ -1,2 +1,165 @@
-# MiniRetroPC-ESP32
-Functional 3D-printed Mini Retro PC powered by ESP32, featuring a Windows XP-inspired interface, interactive BIOS, Turbo Mode, Media Player and Wi-Fi SD Manager. Developed by Janderled, Brazil.
+# 🖥️ Mini Retro PC ESP32
+
+### V2.6.4 — Turbo Mode Edition
+**Developed by Janderled | Made in Brazil 🇧🇷**
+
+![ESP32](https://img.shields.io/badge/Hardware-ESP32-blue)
+![Firmware](https://img.shields.io/badge/Firmware-V2.6.4-blue)
+![Arduino](https://img.shields.io/badge/Platform-Arduino-00979D)
+![Status](https://img.shields.io/badge/Public_Build-Pending_Validation-orange)
+
+## 🇺🇸 About the Project
+
+A functional miniature retro desktop computer, combining
+3D printing, electronics, embedded programming and nostalgia.
+
+Powered by an ESP32, this project recreates the experience
+of a classic Windows XP-era desktop computer through a
+custom graphical interface.
+
+It is not an actual Windows operating system or emulator.
+
+### Main Features
+
+- Interactive BIOS setup
+- Retro desktop interface
+- Functional five-direction miniature mouse
+- Power, Reset and Turbo buttons
+- Persistent Turbo Mode
+- Simulated HDD activity LED
+- Media Player with seven audio visualizations
+- DFPlayer Mini audio system
+- MJPEG video screensaver — Retro Orbit
+- Wi-Fi connectivity and network clock
+- Local Wi-Fi SD Card Manager
+- Persistent configuration storage
+- Custom 3D-printed enclosure
+
+## 🇧🇷 Sobre o Projeto
+
+Miniatura funcional de um computador retrô, desenvolvida
+com ESP32, impressão 3D, eletrônica e programação embarcada.
+
+O projeto nasceu da paixão pela tecnologia e pela nostalgia
+dos computadores da época do Windows XP.
+
+### Principais Funcionalidades
+
+- BIOS interativa e configurável
+- Interface gráfica retrô
+- Mouse funcional de cinco direções
+- Botões Power, Reset e Turbo
+- Modo Turbo com configuração persistente
+- LED de atividade simulada do HD
+- Reprodutor de músicas
+- Sete visualizadores de áudio
+- Proteções de tela
+- Reprodução de vídeo MJPEG
+- Gerenciador de cartão SD via Wi-Fi
+- Relógio sincronizado pela internet
+
+## 🔧 Hardware
+
+| Component | Specification |
+|---|---|
+| Microcontroller | ESP32 DevKit 30-pin |
+| CPU | 240 MHz |
+| Flash | 4 MB |
+| Display | ILI9488 SPI 3.5-inch |
+| Resolution | 480 × 320 |
+| Audio | DFPlayer Mini |
+| Storage | Two independent SD cards |
+| Connectivity | Wi-Fi 2.4 GHz |
+| Power supply | Protected 18650 system, regulated 5V |
+| Enclosure | 3D printed |
+
+## 📂 Repository Structure
+
+- MiniRetroPC_V264_Public — ESP32 firmware
+- SD_AUDIO_DFPLAYER — Synthetic audio and demo music
+- SD_DISPLAY — Video demo and music catalog
+- LEIA_PRIMEIRO_PT_EN.txt — Installation guide
+- PINAGEM.txt — Hardware pinout
+- CREDITOS.txt — Credits and dependencies
+- VALIDACAO.txt — Validation checklist
+
+## 💻 Software Requirements
+
+- Arduino IDE 2.x
+- ESP32 Arduino Core 2.0.9 (reference)
+- Adafruit GFX Library
+- Adafruit BusIO
+- DFRobotDFPlayerMini
+- JPEGDEC
+
+Board: ESP32 Dev Module
+
+Partition: Huge APP — No OTA
+
+Before compiling, read LEIA_PRIMEIRO_PT_EN.txt and
+check PINAGEM.txt.
+
+Wi-Fi and the SD Manager require local configuration.
+Never commit personal Wi-Fi credentials or passwords.
+
+## 🖨️ 3D Printing — MakerWorld
+
+The mechanical models and assembly documentation
+are being prepared for distribution through MakerWorld.
+
+The official model link will be added after publication.
+
+## ⚠️ Development Status
+
+The private V2.6.4 Turbo Mode prototype was physically
+validated on December 6, 2026.
+
+This public edition uses replacement graphical assets,
+synthetic audio and the original Retro Orbit video demo.
+
+The public firmware still requires Arduino compilation
+and physical hardware validation before its official release.
+
+## 👨‍💻 Developer
+
+**Jander César Albuquerque Faria**
+
+**Janderled — Brazil 🇧🇷**
+
+Electronics, telecommunications, embedded systems,
+retro computing and 3D printing.
+
+Development and integration with AI-assisted engineering.
+
+## 🤝 Credits
+
+Original mechanical model:
+
+**Retro Desktop PC Raspberry Pi Case**
+
+Original designer: **fantasticmrdavid**
+
+https://makerworld.com/en/models/404844-retro-desktop-pc-raspberry-pi-case
+
+Mechanical adaptations, electronic integration,
+firmware development and prototype testing by Janderled.
+
+## 📜 Copyright and Licensing
+
+This is an independent enthusiast project.
+
+Windows XP and other third-party trademarks belong
+to their respective owners.
+
+This public edition does not include original Windows XP
+artwork, system sounds or Johnny Castaway media.
+
+Third-party libraries retain their respective licenses.
+The software and mechanical distribution licenses
+will be finalized before public release.
+
+---
+
+**Created with passion for electronics and retro computing.**
+
+**Janderled — 2026 🇧🇷**
