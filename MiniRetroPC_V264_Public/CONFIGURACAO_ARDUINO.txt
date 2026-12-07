@@ -1,0 +1,12 @@
+MINI RETRO PC V2.6.4 PUBLIC — Arduino IDE / CLI
+Board: ESP32 Dev Module (esp32:esp32:esp32)
+ESP32 core: 2.0.9 reference; external libraries as LEIA_PRIMEIRO_PT_EN.txt.
+CPU 240 MHz; Flash 4MB DIO 80MHz; Huge APP (3MB No OTA / 1MB SPIFFS);
+Upload 115200; PSRAM Disabled; Core Debug None; Erase All Flash Disabled.
+Serial Monitor: 115200.
+
+COMPILAR.bat builds with Arduino CLI using its configured installed libraries.
+GRAVAR_ESP32.bat prompts for the actual COM port and compiles/uploads.
+Neither script installs libraries, erases the whole flash or supports OTA.
+The IDE Tools menu must be checked manually. See sketch.yaml for CLI defaults.
+Public build not compiled on ESP32 or physically tested at preparation time.

@@ -1,0 +1,36 @@
+Mini Retro PC ESP32 — V2.6.4 MakerWorld Public Edition
+Project / Projeto: Janderled — Jander César Albuquerque Faria, 2026.
+
+Mechanical design origin / Origem do design mecânico:
+Retro Desktop PC Raspberry Pi case — fantasticmrdavid.
+https://makerworld.com/en/models/404844-retro-desktop-pc-raspberry-pi-case
+Mechanical remix, electronic integration, firmware development and physical
+validation by Janderled, with AI-assisted development.
+
+Model license / Licença dos modelos 3D:
+Confirm the original model's actual license on its MakerWorld page before
+publishing any derivative. The selected CC BY-SA license for the 3D remix
+must comply with that source license. This firmware ZIP contains no STLs.
+
+Software license / Licença do software:
+The code and original generated assets in this package are prepared for the
+project owner's review and authorized distribution. No new open-source
+license is imposed by this preparation. The owner should choose and explicitly
+apply the software license before publication (e.g. MIT for own code), while
+respecting any rights or obligations associated with pre-existing code.
+
+Dependencies / Dependências (not bundled / não incluídas):
+Espressif Arduino-ESP32: https://github.com/espressif/arduino-esp32
+Adafruit GFX: https://github.com/adafruit/Adafruit-GFX-Library
+Adafruit BusIO: https://github.com/adafruit/Adafruit_BusIO
+DFRobotDFPlayerMini: https://github.com/DFRobot/DFRobotDFPlayerMini
+JPEGDEC: https://github.com/bitbank2/JPEGDEC
+Each library retains its own license and copyright. Install separately.
+
+Artwork and media / Recursos gráficos e mídias:
+Original geometric desktop and neutral system screens, procedural Retro Orbit
+MJPEG demo, synthetic sound effects and test tunes generated for this edition.
+No original Windows XP wallpaper, boot logo, system sound, website screenshot,
+Johnny Castaway video/audio or branded bitmap has been copied into this ZIP.
+No third-party font file or library source is redistributed. The project is an
+independent retro-inspired simulation, not affiliated with Microsoft or others.

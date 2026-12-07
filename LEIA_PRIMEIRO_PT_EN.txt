@@ -1,0 +1,125 @@
+MINI RETRO PC ESP32 — V2.6.4 MAKERWORLD PUBLIC EDITION
+Janderled / Jander César Albuquerque Faria — Brasil, 07/12/2026
+
+PORTUGUÊS
+Esta é uma adaptação pública da versão particular V2.6.4 Turbo Mode Edition,
+validada no equipamento original em 06/12/2026. A interface gráfica, os sons,
+o portal e o vídeo de demonstração foram substituídos por recursos próprios.
+Não executa o Windows nem um navegador real; é uma simulação em ESP32.
+A edição pública ainda exige compilação e teste no equipamento antes de ser
+considerada validada. Não substitua seu backup privado.
+
+1. Extraia o ZIP inteiro no computador. A pasta MiniRetroPC_V264_Public
+   contém o .ino de mesmo nome, todos os headers e os scripts de Windows.
+2. Instale Arduino IDE 2.x, suporte ESP32 da Espressif (versão 2.0.9 usada
+   no equipamento de referência) e, no Gerenciador de Bibliotecas:
+   Adafruit GFX Library (e Adafruit BusIO, se solicitado), DFRobotDFPlayerMini,
+   JPEGDEC (Larry Bank). SD, SPI, Preferences, WiFi e WebServer vêm do core.
+   Não instale uma segunda biblioteca SD. As versões exatas das bibliotecas
+   externas do equipamento original não foram registradas.
+3. Confira a pinagem e a alimentação antes de ligar, conforme PINAGEM.txt.
+   GPIO34 e 35 precisam de pull-up externo de 10 kΩ a 3,3 V. O LED Turbo
+   fica no GPIO13, com resistor em série. Nunca use GPIO35 como saída.
+4. Abra MiniRetroPC_V264_Public.ino. Ferramentas: ESP32 Dev Module, CPU
+   240 MHz, Flash 4 MB DIO 80 MHz, Huge APP (3 MB No OTA / 1 MB SPIFFS),
+   upload 115200, PSRAM Disabled, Core Debug None, Erase Flash Disabled.
+   Monitor Serial 115200. Alternativamente use os BATs na pasta do sketch.
+   Se Connecting... não avançar, mantenha BOOT pressionado até começar
+   a conexão/gravação e solte. Use a USB sem alimentação simultânea pelo
+   conversor de bateria; confirme isolamento de alimentação antes de ligar.
+5. Com o equipamento desligado, prepare dois cartões FAT32 compatíveis:
+   • Copie o CONTEÚDO de SD_DISPLAY para a raiz do SD ligado ao ILI9488.
+     A raiz deve ter /musicas.txt e /Video/Dia/0101.mjpeg.
+   • Copie o CONTEÚDO de SD_AUDIO_DFPLAYER para a raiz do SD do DFPlayer.
+     A raiz deve ter /mp3 e /02, não a pasta externa SD_AUDIO_DFPLAYER.
+   Não formate nem sobrescreva os cartões do seu projeto particular sem backup.
+   Para a primeira montagem, carregue os arquivos antes de fechar o gabinete.
+6. Wi-Fi e SD Manager são opcionais, desligados por padrão. Em wifiConfig.h,
+   informe sua rede 2,4 GHz e a senha. Para ativar o gerenciador, altere
+   SD_MANAGER_ENABLED para true e defina SD_MANAGER_PASSWORD com pelo menos
+   12 caracteres, exclusiva para o dispositivo. Não publique esse arquivo
+   depois de preenchê-lo. Recompile e grave. O IP aparece no Monitor Serial.
+   Abra http://IP_DO_ESP32/ no navegador da mesma rede, usuário admin e sua
+   senha. O servidor usa HTTP sem TLS: somente em rede local confiável.
+   Nunca encaminhe a porta 80 para a internet. A pasta /Video é protegida
+   contra alterações pelo gerenciador. Os arquivos de áudio do DFPlayer
+   não são acessíveis por esse servidor. O relógio usa BRT (UTC-3) por padrão.
+7. Duplo clique no ícone Media Player. Play, Pause, Stop, anterior, próxima,
+   Aleat, Repet, volume e setas do Spectrum Analyzer. Ler SD recarrega o
+   catálogo com o player parado. Minimizar mantém a música; X encerra.
+   Visualizações e barra de tempo são simuladas/estimadas, não FFT real.
+   Use /02/001.mp3, /02/002.mp3 etc.; catálogo /musicas.txt no SD do display:
+   ID|duração em segundos|artista|título. Máximo 64 faixas, ID 1–255, 0 se
+   duração desconhecida. Não use | nos nomes.
+8. Protetor Video MJPEG: selecione no menu de proteção ou BIOS. O vídeo
+   original Retro Orbit incluído tem 90 JPEGs baseline, 320x240, 15 FPS,
+   índice de offsets e atualização Delta. Não altere seu arquivo indexado.
+   Vídeos próprios/autorizados podem ser preparados no mesmo formato em
+   /Video/Dia, /Video/Noite, /Video/Amanhecer ou /Video/Entardecer; arquivos
+   diferentes usam leitura sequencial, sem garantia da mesma fluidez.
+   Cada JPEG precisa ter menos de 65536 bytes. Áudio opcional por ID de
+   quatro dígitos: /Video/Dia/0101.mjpeg usa /mp3/0101.mp3 no SD de áudio.
+9. Turbo: toque o botão no GPIO34 para alternar o estado, salvo em NVS.
+   O LED do GPIO13 indica a seleção. Turbo ON: animação de boot = 1 s.
+   Turbo OFF: tempo de boot definido na BIOS (3–30 s). O POST, a tela de
+   boas-vindas e as demais etapas não são acelerados. CPU permanece 240 MHz.
+   Para entrar na BIOS, clique no mouse durante Press DEL to enter SETUP.
+   Use as direções do mouse; clique para confirmar e mantenha clique para sair.
+
+IMPORTANTE PARA O MAKERWORLD: a documentação anterior descreve o protótipo
+particular. Para esta edição pública, prevalecem estas instruções de mídia,
+Wi-Fi e SD. Não há imagens, sons ou vídeos originais do Windows XP ou Johnny
+Castaway neste ZIP. Não distribua suas mídias particulares sem autorização.
+A licença do modelo 3D deve respeitar a origem do Remix; a licença do código
+é independente e depende da escolha expressa de seu titular (ver CREDITOS.txt).
+
+ENGLISH
+This is a public adaptation of the private V2.6.4 Turbo Mode Edition, which
+was tested on the original device on 6 December 2026. Artwork, audio, portal
+and video demo have been replaced with original assets. It is an ESP32
+simulation, not an actual Windows installation or web browser. This public
+variant still needs an Arduino build and physical validation. Keep your
+private firmware and SD cards backed up.
+
+1. Extract the entire ZIP. Open MiniRetroPC_V264_Public/MiniRetroPC_V264_Public.ino.
+2. Install Arduino IDE 2.x, Espressif ESP32 core (reference device used 2.0.9),
+   Adafruit GFX Library (+ Adafruit BusIO if requested), DFRobotDFPlayerMini
+   and JPEGDEC (Larry Bank). SD/SPI/Preferences/WiFi/WebServer are included
+   in the core. Exact external library versions on the prototype are unknown.
+3. Check wiring in PINAGEM.txt. GPIO34 and 35 need external 10k pull-ups to
+   3.3V; Turbo LED uses GPIO13 with a series resistor. GPIO35 is input-only.
+4. ESP32 Dev Module; CPU 240MHz; Flash 4MB, DIO, 80MHz; Huge APP (no OTA);
+   upload 115200; PSRAM disabled; Debug None; erase flash disabled.
+   Serial monitor 115200. Windows BAT scripts are optional. Hold BOOT if
+   automatic upload fails. Avoid simultaneous USB and battery-boost power.
+5. With power disconnected, copy the CONTENTS of SD_DISPLAY to the LCD SD
+   card root, and the CONTENTS of SD_AUDIO_DFPLAYER to the separate audio SD
+   card root (FAT32). Do not overwrite private cards without a backup.
+6. For optional Wi-Fi, fill in WIFI_SSID and WIFI_PASSWORD in wifiConfig.h.
+   Use a 2.4 GHz network. Enable SD_MANAGER_ENABLED and set a unique password
+   of 12+ characters to enable the HTTP SD Manager. Upload firmware again.
+   Open the IP shown in Serial Monitor in a local browser; user admin and
+   your own password. HTTP is unencrypted: trusted LAN only, no port forwarding.
+   /Video is write-protected in the manager; the DFPlayer card is inaccessible
+   from it. Default clock timezone is BRT (UTC-3).
+7. Double-click Media Player. Controls: play/pause, stop, previous/next,
+   shuffle, repeat, volume and visualizer arrows. Ler SD reloads the catalog
+   when stopped. Minimizar keeps audio running; X stops it. Visualizations
+   are synthetic; playback progress is estimated. Catalog format:
+   ID|seconds|artist|title, max 64 tracks, ID 1–255, duration 0 if unknown.
+8. Choose Video MJPEG in the screensaver settings. The original Retro Orbit
+   demo is indexed (90 baseline JPEG frames, 320x240, 15FPS) and uses Delta
+   rendering. Other authorized MJPEG clips may use sequential playback in
+   /Video subfolders (Dia, Noite, Amanhecer, Entardecer), with frame size
+   below 65536 bytes. Speed is not guaranteed. Four-digit clip IDs map to
+   optional MP3 sounds under /mp3 on the DFPlayer card.
+9. Turbo switch on GPIO34 toggles a persistent setting; LED on GPIO13.
+   Turbo ON: 1-second boot animation; OFF: BIOS setting, 3–30 seconds.
+   POST and welcome screen remain unchanged; CPU remains at 240MHz.
+   Click during Press DEL to enter SETUP; use direction controls and click.
+
+The earlier assembly guide describes the private prototype. For this public
+variant, use the media paths, network setup and SD instructions in this file.
+No original Windows XP or Johnny Castaway assets are included. Do not upload
+third-party media without permission. Model and software licensing are separate;
+see CREDITOS.txt. Public firmware build and hardware tests are still pending.

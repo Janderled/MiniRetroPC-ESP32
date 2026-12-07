@@ -1,0 +1,46 @@
+MINI RETRO PC ESP32 — V2.6.4 PUBLIC EDITION — PINOUT
+ESP32 DevKit 30-pin / WROOM-32 (check board silkscreen)
+
+GPIO | Function / Função
+  2  | SD_CS (LCD SD)
+  4  | Mouse click / clique
+  5  | Mouse up / cima
+ 12  | Mouse right / direita
+ 13  | Turbo LED, active HIGH, 330 ohm series resistor
+ 14  | Mouse down / baixo
+ 15  | Mouse left / esquerda
+ 16  | ESP RX2 <- DFPlayer TX
+ 17  | ESP TX2 -> 1k series -> DFPlayer RX
+ 18  | SPI SCK -> 22 ohm series -> LCD and SD
+ 19  | SPI MISO <- SD only; leave LCD SDO disconnected
+ 21  | Power LED, series resistor
+ 22  | HDD LED, series resistor
+ 23  | SPI MOSI -> 22 ohm series -> LCD and SD
+ 25  | LCD DC
+ 26  | LCD RESET
+ 27  | LCD CS
+ 32  | Power button to GND, internal pull-up
+ 33  | Backlight control, HIGH=on in this firmware; verify driver polarity
+ 34  | Turbo button to GND; EXTERNAL 10k pull-up to 3.3V
+ 35  | Reset button to GND; EXTERNAL 10k pull-up to 3.3V
+ 36  | VP, spare input only
+ 39  | VN, spare input only
+ 1/3 | USB serial, reserved
+ EN  | Hardware reset, reserved
+ 0   | BOOT button, reserved
+
+GPIO34/35/36/39 input-only, no internal pull resistors. Never drive LEDs
+from those pins. All GPIO signals 3.3V, not 5V tolerant. GPIO2/5/12/15
+are boot strap pins: avoid holding mouse buttons while powering/programming.
+The mouse is a custom 6-contact joystick, NOT a standard PS/2 device.
+Mini-DIN custom mapping: 1 click, 2 left, 3 GND, 4 right, 5 up, 6 down;
+check actual wiring continuity. No 5V in this mouse connector.
+
+Power: regulated 5V rail only for modules rated for 5V; ESP32 VIN/5V,
+DFPlayer and compatible LCD module. Common GND. Use 3.3V logic.
+Single protected 18650 cell, suitable TP4056 charger with protection and
+MT3608 boost adjusted and verified under load. Do not bypass protection;
+charge with device power off if charger lacks power-path management.
+Do not connect USB and boost output simultaneously unless isolated safely.
+Speaker connects between SPK1 and SPK2; neither output goes to GND.
+Check your board/module voltage ratings, polarity, thermal limits and wiring.

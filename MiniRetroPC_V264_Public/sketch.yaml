@@ -1,0 +1,4 @@
+default_fqbn: esp32:esp32:esp32:CPUFreq=240,FlashMode=dio,FlashFreq=80,FlashSize=4M,PartitionScheme=huge_app,UploadSpeed=115200,PSRAM=disabled,DebugLevel=none,EraseFlash=none
+default_protocol: serial
+default_port_config:
+  baudrate: "115200"

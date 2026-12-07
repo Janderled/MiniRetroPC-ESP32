@@ -1,0 +1,30 @@
+VALIDAÇÃO / VALIDATION — 07/12/2026
+
+Base particular / Private base: V2.6.4 Turbo Mode Edition, user validated.
+Public changes: replaced 10 graphical asset headers, original indexed video,
+synthetic audio and demo music, generic video folders and UI labels,
+blank network credentials, opt-in local SD Manager with 12+ char password,
+removed private COM default, public instructions and credits.
+Unchanged: GPIO definitions, SPI frequencies, display driver, MediaPlayer
+logic, visualizer, persistent Turbo/NVS, irregular HDD and mouse logic
+(except neutral labels), DFPlayer control and SD transfer mechanisms.
+
+Checks performed: archive integrity, generated array dimensions and host C++
+compilation of asset headers, JPEG offsets/frame geometry, MP3 decode, catalog
+paths and private credential scan, GPIO and timing constants comparison.
+
+NOT PERFORMED: Arduino ESP32 build/link, upload and device tests of this
+public variant. No claim of hardware validation for this build.
+
+Test checklist before public release / Testes antes da publicação:
+[ ] Compile using ESP32 core 2.0.9 and required libraries.
+[ ] Boot, welcome, desktop, mouse hitboxes and cursor restoration.
+[ ] All six screensavers; Retro Orbit plays and repeats (Video INDEX: OK).
+[ ] Both demo tracks, play/pause/stop and seven visualizations.
+[ ] Audio after stopping music and exiting video; shutdown sound.
+[ ] Turbo LED and 1s boot animation after restart; normal BIOS time restored.
+[ ] HDD activity, Power and Reset buttons.
+[ ] Optional Wi-Fi: manager disabled with default settings; enable with own
+    password, test login rejection/acceptance, upload/download/rename/delete
+    a temporary file, and /Video protection.
+[ ] Confirm model source license and choose code license prior to publishing.
