@@ -163,13 +163,12 @@ This is an independent enthusiast project.
 Windows XP and other third-party trademarks belong
 to their respective owners.
 
-This public edition does not include original Windows XP
-artwork, system sounds or Johnny Castaway media.
+The public firmware and included demo media are intended to exclude original Windows XP artwork, system sounds and Johnny Castaway media. Historical prototype photographs show the private build, including third-party visual elements.
 
 Third-party libraries retain their respective licenses.
 Original software authored by Janderled is licensed under the [MIT License](LICENSE).
 Third-party assets, libraries, trademarks, photographs and mechanical models are not covered by that license.
-Distribution of mechanical derivatives remains subject to the original model's license.
+The original mechanical model is licensed under Creative Commons Attribution-ShareAlike (CC BY-SA), as shown on its MakerWorld page. Mechanical derivatives must retain attribution and use the applicable same or compatible license; verify the exact version via the source license link.
 
 O código original de Janderled está sob a [licença MIT](LICENSE).
 Modelos mecânicos, fotografias, marcas, bibliotecas e recursos de terceiros não estão abrangidos por ela.
