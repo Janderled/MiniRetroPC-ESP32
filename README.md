@@ -113,10 +113,11 @@ Never commit personal Wi-Fi credentials or passwords.
 
 ## 🖨️ 3D Printing — MakerWorld
 
-The mechanical models and assembly documentation
-are being prepared for distribution through MakerWorld.
+The mechanical models and assembly documentation are published on MakerWorld.
 
-The official model link will be added after publication.
+**[Download the 3D models and print profile / Baixar modelos 3D e perfil de impressão](https://makerworld.com/pt/models/3764355-mini-retro-pc-esp32-windows-xp-turbo-edition#profileId-4333313)**
+
+Published on December 7, 2026 / Publicado em 7 de dezembro de 2026.
 
 ## ⚠️ Development Status
 
