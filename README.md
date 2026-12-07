@@ -126,8 +126,11 @@ validated on December 6, 2026.
 This public edition uses replacement graphical assets,
 synthetic audio and the original Retro Orbit video demo.
 
-The public firmware still requires Arduino compilation
-and physical hardware validation before its official release.
+The public firmware was successfully compiled by the developer.
+Physical hardware validation is still pending. This is an experimental public edition.
+
+O firmware público foi compilado com sucesso pelo desenvolvedor.
+A validação física ainda está pendente; esta edição é experimental.
 
 ## 👨‍💻 Developer
 
@@ -164,8 +167,12 @@ This public edition does not include original Windows XP
 artwork, system sounds or Johnny Castaway media.
 
 Third-party libraries retain their respective licenses.
-The software and mechanical distribution licenses
-will be finalized before public release.
+Original software authored by Janderled is licensed under the [MIT License](LICENSE).
+Third-party assets, libraries, trademarks, photographs and mechanical models are not covered by that license.
+Distribution of mechanical derivatives remains subject to the original model's license.
+
+O código original de Janderled está sob a [licença MIT](LICENSE).
+Modelos mecânicos, fotografias, marcas, bibliotecas e recursos de terceiros não estão abrangidos por ela.
 
 ---
 
