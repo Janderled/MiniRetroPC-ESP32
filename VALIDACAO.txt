@@ -13,11 +13,13 @@ Checks performed: archive integrity, generated array dimensions and host C++
 compilation of asset headers, JPEG offsets/frame geometry, MP3 decode, catalog
 paths and private credential scan, GPIO and timing constants comparison.
 
-NOT PERFORMED: Arduino ESP32 build/link, upload and device tests of this
-public variant. No claim of hardware validation for this build.
+Arduino ESP32 compilation: successful, as reported by the developer.
+NOT PERFORMED: upload and device tests of this public variant.
+No claim of hardware validation for this build.
 
 Test checklist before public release / Testes antes da publicação:
-[ ] Compile using ESP32 core 2.0.9 and required libraries.
+[x] Arduino ESP32 compilation reported successful by the developer.
+    Exact build log and installed library versions not independently verified.
 [ ] Boot, welcome, desktop, mouse hitboxes and cursor restoration.
 [ ] All six screensavers; Retro Orbit plays and repeats (Video INDEX: OK).
 [ ] Both demo tracks, play/pause/stop and seven visualizations.
@@ -27,4 +29,5 @@ Test checklist before public release / Testes antes da publicação:
 [ ] Optional Wi-Fi: manager disabled with default settings; enable with own
     password, test login rejection/acceptance, upload/download/rename/delete
     a temporary file, and /Video protection.
-[ ] Confirm model source license and choose code license prior to publishing.
+[x] Source model license family confirmed: CC BY-SA; exact version to verify.
+[x] MIT license approved for original software.
