@@ -13,11 +13,11 @@ publishing any derivative. The selected CC BY-SA license for the 3D remix
 must comply with that source license. This firmware ZIP contains no STLs.
 
 Software license / Licença do software:
-The code and original generated assets in this package are prepared for the
-project owner's review and authorized distribution. No new open-source
-license is imposed by this preparation. The owner should choose and explicitly
-apply the software license before publication (e.g. MIT for own code), while
-respecting any rights or obligations associated with pre-existing code.
+Original software authored by Janderled is licensed under the MIT License
+(see LICENSE). Third-party code, assets, libraries, photographs, trademarks
+and mechanical models are not covered by this license and remain subject to
+applicable rights and obligations.
+Código original de Janderled: licença MIT (ver LICENSE).
 
 Dependencies / Dependências (not bundled / não incluídas):
 Espressif Arduino-ESP32: https://github.com/espressif/arduino-esp32
