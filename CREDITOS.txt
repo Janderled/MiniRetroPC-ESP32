@@ -8,9 +8,10 @@ Mechanical remix, electronic integration, firmware development and physical
 validation by Janderled, with AI-assisted development.
 
 Model license / Licença dos modelos 3D:
-Confirm the original model's actual license on its MakerWorld page before
-publishing any derivative. The selected CC BY-SA license for the 3D remix
-must comply with that source license. This firmware ZIP contains no STLs.
+Original model license: Creative Commons Attribution-ShareAlike (CC BY-SA),
+as shown on the source MakerWorld page. Mechanical derivatives must retain
+attribution and use the applicable same or compatible license; verify the
+exact version via the original license link. This firmware ZIP contains no STLs.
 
 Software license / Licença do software:
 Original software authored by Janderled is licensed under the MIT License
