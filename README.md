@@ -8,6 +8,15 @@
 ![Arduino](https://img.shields.io/badge/Platform-Arduino-00979D)
 ![Status](https://img.shields.io/badge/Public_Build-Pending_Validation-orange)
 
+<p align="center">
+  <img src="photos/01-desktop.webp" width="420" alt="Mini Retro PC ESP32">
+</p>
+
+<p align="center">
+  <b>Mini Retro PC — V2.6.4 Turbo Mode Edition</b><br>
+  Designed and developed by Janderled — Brazil 🇧🇷
+</p>
+
 ## 🇺🇸 About the Project
 
 A functional miniature retro desktop computer, combining
@@ -163,3 +172,23 @@ will be finalized before public release.
 **Created with passion for electronics and retro computing.**
 
 **Janderled — 2026 🇧🇷**
+
+---
+
+## 📸 Project Gallery / Galeria do Projeto
+
+| Front View | Side View | Rear View |
+|:---:|:---:|:---:|
+| ![Front](photos/02-front-view.webp) | ![Side](photos/03-side-view.webp) | ![Rear](photos/04-rear-view.webp) |
+
+| Connections | Interactive BIOS | Media Player |
+|:---:|:---:|:---:|
+| ![Connections](photos/05-rear-connections.webp) | ![BIOS](photos/06-bios.webp) | ![Media Player](photos/07-media-player.webp) |
+
+> Photos show the original private V2.6.4 prototype.
+> The public firmware uses replacement graphical and audio assets.
+>
+> As fotos apresentam o protótipo particular V2.6.4.
+> O firmware público utiliza recursos gráficos e sonoros substitutos.
+
+**Janderled — Made in Brazil 🇧🇷**
