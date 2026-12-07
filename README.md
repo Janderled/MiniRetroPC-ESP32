@@ -192,3 +192,11 @@ will be finalized before public release.
 > O firmware público utiliza recursos gráficos e sonoros substitutos.
 
 **Janderled — Made in Brazil 🇧🇷**
+
+## 📚 Technical Documentation / Documentação Técnica
+
+- [Technical and Assembly Manual (PT/EN)](docs/01_Technical_and_Assembly_Manual_PT_EN.pdf)
+- [ESP32 Wiring Diagram (PT/EN)](docs/02_ESP32_Wiring_Diagram_PT_EN.pdf)
+- [Bill of Materials (PT/EN)](docs/04_Bill_of_Materials_PT_EN.txt)
+
+---
